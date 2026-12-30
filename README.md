@@ -1,5 +1,9 @@
-# Backend Developer Portfolio
+# 유병규 (Byeong-gyu Yoo)
 > **Backend Developer** | 성능 최적화와 안정적인 시스템 구축에 관심이 많은 개발자입니다.
+
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=ybg6539)](https://solved.ac/ybg6539/) 
+[![Gmail](https://img.shields.io/badge/-ybg653924@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ybg653924@gmail.com)
+<br> <!-- [코테 연습](https://github.com/Gyulguma/Coding-Drawer) -->
 
 ---
 
@@ -59,12 +63,12 @@ SSAFY에서 5주간 진행한 교육 기부 플랫폼으로, 실시간 채팅 �
 | **메아리** | 교육 기부 플랫폼 | 2025.07-08 | BE, Infra | Spring Boot, AWS EC2, AWS S3, MySQL, Redis, Kafka, Docker, Jenkins | Private |
 | **Trippy** | 여행 플래너 서비스 | 2025.05 | Full Stack | Spring Boot, MySQL, Vue.js | Private |
 | **메타버스 쇼핑몰** | 3D 가상 패션 서비스 | 2024.09-12 | BE, QA | Spring Boot, AWS | Private |
-| **Busan.zip** | 부산 관광/정착 서비스 | 2024.10 | BE, Infra | Spring Boot, AWS, MySQL, Python | Private |
+| **Busan.zip** | 부산 관광/정착 서비스 | 2024.10 | BE, Infra | Spring Boot, AWS, MySQL, Python | [GitHub](https://github.com/orgs/dive-2024-busanzip/repositories) |
 | **INFO.M** | 학교 정보 알리미 | 2024.07-08 | BE, Infra | AWS Lambda | Private |
 | **귀위비** | 생활용품 알림 서비스 | 2024.06 | BE, Infra | Spring Boot, AWS Bedrock, AWS Lambda | Private |
 | **리뷰캔버스** | 서드파티 리뷰 시스템 | 2024.03-06 | BE | Spring Boot, MySQL | Private |
 | **AMS** | 학원 성적 관리 시스템 | 2023.03-07 | Full Stack | Spring Boot, React, Tailwind | [GitHub](https://github.com/Gyulguma/AMS) |
-| **GetIT** | 전자기기 추천 서비스 | 2022.03-08 | BE | Spring Boot, AWS, Redis | Private |
+| **GetIT** | 전자기기 추천 서비스 | 2022.03-08 | BE | Spring Boot, AWS, Redis | [GitHub](https://github.com/UMC-GetIT/GetIT-server) |
 
 </details>
 
